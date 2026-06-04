@@ -77,7 +77,6 @@ class IntegrasiBusiness
 
     // Proses peminjaman (modul Peminjaman Bottom-Up)
     // Integrasi: Anggota + Buku → Peminjaman
-
     public static function prosesPeminjaman(int $idAnggota, int $idBuku): array
     {
         // Cek Modul Anggota

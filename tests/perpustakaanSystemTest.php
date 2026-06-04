@@ -170,7 +170,7 @@ class perpustakaanSystemTest extends TestCase
 {
 
     // TC-SYS-01
-    public function testTC_SYS_01_LoginPetugasValid(): void
+    public function testLoginPetugasValid(): void
     {
         // Input : username = petugas01 (valid), password = petugas123 (valid)
         $hasil = SistemPerpustakaan::login('petugas01', 'petugas123');
@@ -181,7 +181,7 @@ class perpustakaanSystemTest extends TestCase
     }
 
     // TC-SYS-02
-    public function testTC_SYS_02_AdminTambahBukuBaru(): void
+    public function testAdminTambahBukuBaru(): void
     {
         // Data buku lengkap dan valid
         $dataBuku = [
